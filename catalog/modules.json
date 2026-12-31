@@ -1,0 +1,16 @@
+
+{
+  "schemaVersion": 1,
+  "catalogName": "LMA Nexus Modules",
+  "modules": [
+    {
+      "id": "SecureAgenda",
+      "name": "LMA SecureAgenda",
+      "version": "1.0.0",
+      "category": "Produtividade",
+      "description": "Cofre pessoal de contatos e senhas.",
+      "minimumNexusVersion": "1.0.0",
+      "releaseTag": "secureagenda-v1.0.0"
+    }
+  ]
+}
